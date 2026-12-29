@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 70" width="1200" height="70" role="img" aria-label="Measure before you claim">
+  <defs><linearGradient id="acc" x1="0" x2="1"><stop offset="0" stop-color="#0891b2"/><stop offset=".5" stop-color="#7c3aed"/><stop offset="1" stop-color="#db2777"/></linearGradient></defs>
+  <rect x="300" y="8" width="600" height="3" rx="1.5" fill="url(#acc)"/>
+  <text x="600" y="50" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="18" font-style="italic" fill="#64748b">“Measure before you claim.”</text>
+</svg>
