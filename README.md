@@ -68,7 +68,7 @@ Q&A over French environmental regulations, citing the **source page**.
 
 `LangChain` `BM25` `Reranker` `FastAPI` `AWS` `K3s`
 
-[**→ Repository**](https://github.com/SAIFDINE23/REPO-RAG)
+[**→ Repository**]([https://github.com/SAIFDINE23/REPO-RAG](https://github.com/SAIFDINE23/AI-RAG-Entreprise.git))
 
 </td>
 <td width="33%" valign="top">
@@ -81,7 +81,7 @@ on the public **AVeriTeC** benchmark
 
 `LangGraph` `Pydantic` `Tool calling` `pytest`
 
-[**→ Repository**](https://github.com/SAIFDINE23/REPO-FACTCHECK)
+[**→ Repository**]([https://github.com/SAIFDINE23/REPO-FACTCHECK](https://github.com/SAIFDINE23/fact-checker-agent.git))
 
 </td>
 <td width="33%" valign="top">
@@ -94,7 +94,7 @@ Batch + streaming recommendations on **110M events**.
 
 `Spark` `Kafka` `Redis` `Airflow` `MLflow`
 
-[**→ Repository**](https://github.com/SAIFDINE23/REPO-RECO)
+[**→ Repository**]([https://github.com/SAIFDINE23/REPO-RECO](https://github.com/SAIFDINE23/ecommerce-reco.git))
 
 </td>
 </tr>
